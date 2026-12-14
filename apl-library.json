@@ -1,0 +1,20 @@
+{
+  "name": "reactpy",
+  "package": "reactpy",
+  "version": "1.0.0",
+  "title": "مكتبة reactpy للغة APL",
+  "description": "مكتبة reactpy للغة APL. كلمات عربية للغة APL تلف حزمة reactpy.",
+  "entry": "reactpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "reactpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "reactpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-reactpy"
+}
