@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة reactpy للغة APL
 
 مكتبة reactpy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `reactpy`.
